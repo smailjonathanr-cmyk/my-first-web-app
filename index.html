@@ -9,8 +9,8 @@
        To change the button color later, edit --button-color below.
        Example green: #16a34a   (hover: #15803d) */
     :root {
-      --button-color: #dc2626;
-      --button-hover: #b91c1c;
+      --button-color: #16a34a;
+      --button-hover: #15803d;
     }
 
     * {
@@ -70,7 +70,7 @@
     }
 
     button:focus-visible {
-      outline: 3px solid #fca5a5;
+      outline: 3px solid #86efac;
       outline-offset: 3px;
     }
 
@@ -97,7 +97,7 @@
     // When the button is clicked, show the congratulations message.
     document.getElementById("myButton").addEventListener("click", function () {
       document.getElementById("message").textContent =
-        "Congrats Jon! You've published your first change.";
+        "You did it, Jon. You're really learning this thing.";
     });
   </script>
 </body>
